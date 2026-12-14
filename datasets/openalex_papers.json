@@ -1,0 +1,58 @@
+[
+    {
+        "title": "Machine learning and deep learning",
+        "authors": [
+            "Christian Janiesch",
+            "Patrick Zschech",
+            "Kai Heinrich"
+        ],
+        "year": 2021,
+        "doi": "https://doi.org/10.1007/s12525-021-00475-2",
+        "abstract": null,
+        "source": "OpenAlex"
+    },
+    {
+        "title": "Machine Learning",
+        "authors": [
+            "\u03a0\u03ac\u03bd\u03bf\u03c2 \u039b\u03bf\u03c5\u03c1\u03af\u03b4\u03b1\u03c2",
+            "Christof Ebert"
+        ],
+        "year": 2016,
+        "doi": "https://doi.org/10.1109/ms.2016.114",
+        "abstract": null,
+        "source": "OpenAlex"
+    },
+    {
+        "title": "Econometrics and Machine Learning",
+        "authors": [
+            "Arthur Charpentier",
+            "Emmanuel Flachaire",
+            "Antoine Ly"
+        ],
+        "year": 2019,
+        "doi": "https://doi.org/10.24187/ecostat.2018.505d.1970",
+        "abstract": null,
+        "source": "OpenAlex"
+    },
+    {
+        "title": "Machine Learning and Law",
+        "authors": [
+            "Harry Surden"
+        ],
+        "year": 2014,
+        "doi": null,
+        "abstract": null,
+        "source": "OpenAlex"
+    },
+    {
+        "title": "Machine learning phases of matter",
+        "authors": [
+            "Juan Carrasquilla",
+            "Roger G. Melko"
+        ],
+        "year": 2017,
+        "doi": "https://doi.org/10.1038/nphys4035",
+        "abstract": null,
+        "source": "OpenAlex"
+    }
+]
