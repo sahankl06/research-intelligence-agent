@@ -1,77 +1,99 @@
+
 import requests
+import time
 import xml.etree.ElementTree as ET
-from models import Papermetadata
-import json
+from src.models import Papermetadata
 
-url = "https://export.arxiv.org/api/query"
 
-params = {
-    "search_query": "all:machine learning",
-    "start": 0,
-    "max_results": 5
-}
+def collect_arxiv(topic, limit=10, start_year=None, end_year=None):
+    url = "https://export.arxiv.org/api/query"
 
-response = requests.get(url, params=params)
-response.raise_for_status()
+    batch_size = 100
+    start = 0
+    papers = []
 
-#print(response.text)
+    ns = {
+        "atom": "http://www.w3.org/2005/Atom",
+        "arxiv": "http://arxiv.org/schemas/atom"
+    }
 
-root = ET.fromstring(response.text)
+    while len(papers) < limit:
 
-ns = {
-    "atom": "http://www.w3.org/2005/Atom",
-    "arxiv": "http://arxiv.org/schemas/atom"
-}
+        remaining = limit - len(papers)
 
-entries = root.findall("atom:entry", ns)
+        search_query = f'all:"{topic}"'
 
-#print("Number of papers:", len(entries))
+        if start_year and end_year:
+            search_query += (
+                f' AND submittedDate:[{start_year}01010000 '
+                f'TO {end_year}12312359]'
+            )
+        elif start_year:
+            search_query += (
+                f' AND submittedDate:[{start_year}01010000 TO 999912312359]'
+            )
+        elif end_year:
+            search_query += (
+                f' AND submittedDate:[000101010000 TO {end_year}12312359]'
+            )
 
-first_paper = entries[0]
+        params = {
+            "search_query": search_query,
+            "start": start,
+            "max_results": min(remaining, batch_size)
+        }
 
-title = first_paper.find("atom:title", ns).text
+        # Respect arXiv API request interval
+        time.sleep(3)
 
-#print("Title:", title)
+        response = requests.get(url, params=params, timeout=60)
+        response.raise_for_status()
 
-papers = []
+        root = ET.fromstring(response.text)
+        entries = root.findall("atom:entry", ns)
 
-for entry in entries:
-    title = entry.find("atom:title", ns).text.strip()
+        if not entries:
+            break
 
-    abstract = entry.find("atom:summary", ns).text.strip()
+        for entry in entries:
+            paper_url = entry.find("atom:id", ns).text.strip()
+            published = entry.find("atom:published", ns).text
 
-    published = entry.find("atom:published", ns).text
-    year = int(published[:4])
+            authors = [
+                a.find("atom:name", ns).text
+                for a in entry.findall("atom:author", ns)
+            ]
 
-    authors = []
-    for author in entry.findall("atom:author", ns):
-        name = author.find("atom:name", ns).text
-        authors.append(name)
-    
-    doi_element = entry.find("arxiv:doi", ns)
-    doi = doi_element.text if doi_element is not None else None
+            doi_element = entry.find("arxiv:doi", ns)
+            doi = doi_element.text if doi_element is not None else None
 
-    metadata = Papermetadata(
-    title=title,
-    authors=authors,
-    year=year,
-    doi=doi,
-    abstract=abstract,
-    source="arXiv"
-    )
+            pdf_url = next(
+                (
+                    link.attrib["href"]
+                    for link in entry.findall("atom:link", ns)
+                    if link.attrib.get("title") == "pdf"
+                ),
+                None
+            )
 
-    papers.append(metadata)
+            metadata = Papermetadata(
+                paper_id=paper_url,
+                title=entry.find("atom:title", ns).text.strip(),
+                authors=authors,
+                abstract=entry.find("atom:summary", ns).text.strip(),
+                doi=doi,
+                arxiv_id=paper_url.split("/")[-1],
+                publication_date=published[:10],
+                year=int(published[:4]),
+                source="arXiv",
+                paper_url=paper_url,
+                pdf_url=pdf_url
+            )
 
-#     print(title)
-#     print(year)
-#     print(authors)
-#     print(doi)
-#     print("----------")
+            papers.append(metadata.model_dump())
 
-# print(papers[0].model_dump())
-papers_data = [paper.model_dump() for paper in papers]
+        print(f"arXiv collected: {len(papers)}/{limit}")
 
-with open("datasets/arxiv_papers.json", "w", encoding="utf-8") as file:
-    json.dump(papers_data, file, indent=4)
+        start += len(entries)
 
-print(f"Collected and saved {len(papers)} papers.")
+    return papers

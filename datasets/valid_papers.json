@@ -1,0 +1,482 @@
+[
+    {
+        "title": "Rain Water Harvesting in Bermuda1",
+        "authors": [
+            "Mark P. Rowe"
+        ],
+        "year": 2011,
+        "doi": "https://doi.org/10.1111/j.1752-1688.2011.00563.x",
+        "abstract": "Rowe, Mark P., 2011. Rain Water Harvesting in Bermuda. Journal of the American Water Resources Association (JAWRA) 47(6):1219–1227. DOI: 10.1111/j.1752-1688.2011.00563.x Abstract: Roof-top rain water harvesting is mandated by law for all buildings in Bermuda and is the primary source of water for domestic supply. The average rate at which rain water is harvested at the typical house with four occupants is, however, insufficient to meet average demand. While just over one-third of households have access to supplementary water either from mains pipelines or private wells, the majority rely on deliveries from water “truckers” (tankers) to augment their rain water supply. Assuming a reasonably constant daily demand, there is a linear relationship between the “maximum optimum capacity” of a water storage tank and the size of the rain water catchment area, which depends on the characteristics of the rainfall at a given geographic location. A simple spreadsheet model was developed to simulate tank storage levels for various combinations of catchment area, tank capacity, and demand, with an input of actual daily rainfall data for a study period of nearly three years. It was found that for typical cycles of rainfall surpluses and deficits in Bermuda, the tank capacity which there is no benefit in exceeding — the “optimum maximum capacity”— is 0.37 m3 of storage capacity per 1 m2 of catchment area. Furthermore, it was concluded that many domestic water storage tanks in Bermuda are larger than necessary, especially so where there is a significant imbalance between rain water supply and demand.",
+        "source": "OpenAlex"
+    },
+    {
+        "title": "Land cover properties and rain water harvesting in urban environments",
+        "authors": [
+            "Uri Nachshon",
+            "Lior Netzer",
+            "Yakov Livshitz"
+        ],
+        "year": 2016,
+        "doi": "https://doi.org/10.1016/j.scs.2016.08.008",
+        "abstract": null,
+        "source": "OpenAlex"
+    },
+    {
+        "title": "OPTIMUM STORAGE VOLUME OF ROOFTOP RAIN WATER HARVESTING SYSTEMS FOR DOMESTIC USE1",
+        "authors": [
+            "Chao‐Hsien Liaw",
+            "Yao‐Lung Tsai"
+        ],
+        "year": 2004,
+        "doi": "https://doi.org/10.1111/j.1752-1688.2004.tb01054.x",
+        "abstract": "Major parameters and optimum storage volumes of rooftop rain water harvesting systems (RRWHSs) have not been investigated in detail in Taiwan. Accordingly, the four major parameters of RRWHSs were herein identified and elucidated using a simulation method. Because the performance of the RRWHSs is sensitive to the runoff coefficient, a field experiment was conducted to determine the runoff coefficient more precisely for various types of roofs. A simulation model including production theory was developed and employed to estimate the most cost effective combination of the roof area and the storage capacity that best supplies a specific volume of water. Consequently, the expansion path of optimum solutions for different volumetric reliability of water supply can be determined. Additionally, the method based on the marginal rate of substitution can be used for determining the rational volumetric reliability. The procedures developed herein constitute an effective tool for preliminarily estimating the most satisfactory storage capacity of any specific roof area and for determining the rational reliability of a corresponding water supply.",
+        "source": "OpenAlex"
+    },
+    {
+        "title": "Rain water harvesting",
+        "authors": [
+            "Mukesh Ruhela",
+            "Rakesh Bhutiani",
+            "Aradhana Anand"
+        ],
+        "year": 2004,
+        "doi": "https://doi.org/10.36953/ecj.2004.0512304",
+        "abstract": "As we all know that about 70 percent of the earth is water but most part of the earth is ocean. Only 3% of total water available on earth is fresh water. Out of the three percent, only 1 percent is accessible as surface fresh water where as the rest 2 percent is locked away in the form of ice caps and glaciers in the polar regions. 1 percent water is regularly renewed by rain fall and other means and thus available on a sustainable basis and easily considered accessible for human use.",
+        "source": "OpenAlex"
+    },
+    {
+        "title": "Rain Water Harvesting",
+        "authors": [
+            "B. P. Radhakrishna"
+        ],
+        "year": 1997,
+        "doi": "https://doi.org/10.17491/jgsi/1997/500301",
+        "abstract": null,
+        "source": "OpenAlex"
+    },
+    {
+        "title": "Changing Data Sources in the Age of Machine Learning for Official Statistics",
+        "authors": [
+            "Cedric De Boom",
+            "Michael Reusens"
+        ],
+        "year": 2023,
+        "doi": null,
+        "abstract": "Data science has become increasingly essential for the production of official statistics, as it enables the automated collection, processing, and analysis of large amounts of data. With such data science practices in place, it enables more timely, more insightful and more flexible reporting. However, the quality and integrity of data-science-driven statistics rely on the accuracy and reliability of the data sources and the machine learning techniques that support them. In particular, changes in data sources are inevitable to occur and pose significant risks that are crucial to address in the context of machine learning for official statistics.\n  This paper gives an overview of the main risks, liabilities, and uncertainties associated with changing data sources in the context of machine learning for official statistics. We provide a checklist of the most prevalent origins and causes of changing data sources; not only on a technical level but also regarding ownership, ethics, regulation, and public perception. Next, we highlight the repercussions of changing data sources on statistical reporting. These include technical effects such as concept drift, bias, availability, validity, accuracy and completeness, but also the neutrality and potential discontinuation of the statistical offering. We offer a few important precautionary measures, such as enhancing robustness in both data sourcing and statistical techniques, and thorough monitoring. In doing so, machine learning-based official statistics can maintain integrity, reliability, consistency, and relevance in policy-making, decision-making, and public discourse.",
+        "source": "arXiv"
+    },
+    {
+        "title": "DOME: Recommendations for supervised machine learning validation in biology",
+        "authors": [
+            "Ian Walsh",
+            "Dmytro Fishman",
+            "Dario Garcia-Gasulla",
+            "Tiina Titma",
+            "Gianluca Pollastri",
+            "The ELIXIR Machine Learning focus group",
+            "Jen Harrow",
+            "Fotis E. Psomopoulos",
+            "Silvio C. E. Tosatto"
+        ],
+        "year": 2020,
+        "doi": null,
+        "abstract": "Modern biology frequently relies on machine learning to provide predictions and improve decision processes. There have been recent calls for more scrutiny on machine learning performance and possible limitations. Here we present a set of community-wide recommendations aiming to help establish standards of supervised machine learning validation in biology. Adopting a structured methods description for machine learning based on data, optimization, model, evaluation (DOME) will aim to help both reviewers and readers to better understand and assess the performance and limitations of a method or outcome. The recommendations are formulated as questions to anyone wishing to pursue implementation of a machine learning algorithm. Answers to these questions can be easily included in the supplementary material of published papers.",
+        "source": "arXiv"
+    },
+    {
+        "title": "Learning Curves for Decision Making in Supervised Machine Learning: A Survey",
+        "authors": [
+            "Felix Mohr",
+            "Jan N. van Rijn"
+        ],
+        "year": 2022,
+        "doi": "10.1007/s10994-024-06619-7",
+        "abstract": "Learning curves are a concept from social sciences that has been adopted in the context of machine learning to assess the performance of a learning algorithm with respect to a certain resource, e.g., the number of training examples or the number of training iterations. Learning curves have important applications in several machine learning contexts, most notably in data acquisition, early stopping of model training, and model selection. For instance, learning curves can be used to model the performance of the combination of an algorithm and its hyperparameter configuration, providing insights into their potential suitability at an early stage and often expediting the algorithm selection process. Various learning curve models have been proposed to use learning curves for decision making. Some of these models answer the binary decision question of whether a given algorithm at a certain budget will outperform a certain reference performance, whereas more complex models predict the entire learning curve of an algorithm. We contribute a framework that categorises learning curve approaches using three criteria: the decision-making situation they address, the intrinsic learning curve question they answer and the type of resources they use. We survey papers from the literature and classify them into this framework.",
+        "source": "arXiv"
+    },
+    {
+        "title": "Active learning for data streams: a survey",
+        "authors": [
+            "Davide Cacciarelli",
+            "Murat Kulahci"
+        ],
+        "year": 2023,
+        "doi": "10.1007/s10994-023-06454-2",
+        "abstract": "Online active learning is a paradigm in machine learning that aims to select the most informative data points to label from a data stream. The problem of minimizing the cost associated with collecting labeled observations has gained a lot of attention in recent years, particularly in real-world applications where data is only available in an unlabeled form. Annotating each observation can be time-consuming and costly, making it difficult to obtain large amounts of labeled data. To overcome this issue, many active learning strategies have been proposed in the last decades, aiming to select the most informative observations for labeling in order to improve the performance of machine learning models. These approaches can be broadly divided into two categories: static pool-based and stream-based active learning. Pool-based active learning involves selecting a subset of observations from a closed pool of unlabeled data, and it has been the focus of many surveys and literature reviews. However, the growing availability of data streams has led to an increase in the number of approaches that focus on online active learning, which involves continuously selecting and labeling observations as they arrive in a stream. This work aims to provide an overview of the most recently proposed approaches for selecting the most informative observations from data streams in real time. We review the various techniques that have been proposed and discuss their strengths and limitations, as well as the challenges and opportunities that exist in this area of research.",
+        "source": "arXiv"
+    },
+    {
+        "title": "Physics-Inspired Interpretability Of Machine Learning Models",
+        "authors": [
+            "Maximilian P Niroomand",
+            "David J Wales"
+        ],
+        "year": 2023,
+        "doi": null,
+        "abstract": "The ability to explain decisions made by machine learning models remains one of the most significant hurdles towards widespread adoption of AI in highly sensitive areas such as medicine, cybersecurity or autonomous driving. Great interest exists in understanding which features of the input data prompt model decision making. In this contribution, we propose a novel approach to identify relevant features of the input data, inspired by methods from the energy landscapes field, developed in the physical sciences. By identifying conserved weights within groups of minima of the loss landscapes, we can identify the drivers of model decision making. Analogues to this idea exist in the molecular sciences, where coordinate invariants or order parameters are employed to identify critical features of a molecule. However, no such approach exists for machine learning loss landscapes. We will demonstrate the applicability of energy landscape methods to machine learning models and give examples, both synthetic and from the real world, for how these methods can help to make models more interpretable.",
+        "source": "arXiv"
+    },
+    {
+        "title": "Quantum Chip Networking and Communication",
+        "authors": [
+            "Pawar Radhika Maruti",
+            "Patu Shradha Gangadhar",
+            "Kulkarni Amarja Bhaskar",
+            "Landge Pooja Pandit"
+        ],
+        "year": 2025,
+        "doi": "https://doi.org/10.48175/ijarsct-29132",
+        "abstract": "Today’s mobile phones depend on towers, satellites, and the internet for communication. They need constant recharges, SIM cards, and network providers. But in the future, communication can become completely different with the help of Quantum Chips. Quantum communication is the process of sending information using quantum states of particles (like photons) instead of traditional electrical signals. These quantum states can represent data in ways that are more secure and faster than normal communication methods. Extremely secure communication (cannot be hacked without detection) Faster and more efficient information transfer, Useful for quantum networks and future internet systems. A Quantum Chip uses the principles of quantum mechanics, such as superposition and entanglement, to process and transfer information. If this chip is used inside a mobile phone, the device can connect directly with another mobile without the need for towers, satellites, or cables. This technology will make mobile communication Highly secure (hack-proof due to quantum properties) Recharge-free communication system Independent of existing network providers. In short, a mobile with a quantum chip will change the way people communicate, bringing the world closer to the era of Quantum Internet. Quantum communication does not require mobile towers, but it does require optical fiber or satellite links to transmit data securely.",
+        "source": "OpenAlex"
+    },
+    {
+        "title": "Quantum Chip",
+        "authors": [
+            "Peter Weiß"
+        ],
+        "year": 2006,
+        "doi": "https://doi.org/10.1002/scin.5591690107",
+        "abstract": null,
+        "source": "OpenAlex"
+    },
+    {
+        "title": "Imaginary-time propagation on a quantum chip",
+        "authors": [
+            "Francesco Turro",
+            "Alessandro Roggero",
+            "Valentina Amitrano",
+            "Piero Luchi",
+            "Kyle Wendt",
+            "Jonathan L. DuBois",
+            "Sofia Quaglioni",
+            "Francesco Pederiva"
+        ],
+        "year": 2022,
+        "doi": "https://doi.org/10.1103/physreva.105.022440",
+        "abstract": "Evolution in imaginary time is a prominent technique for finding the ground state of quantum many-body systems, and the heart of a number of numerical methods that have been used with great success in quantum chemistry, condensed matter, and nuclear physics. We propose an algorithm to implement imaginary time propagation on a quantum computer. Our algorithm is devised in the context of an efficient encoding into an optimized gate, drawing on the underlying characteristics of the quantum device of a unitary operation in an extended Hilbert space. However, we prove that for simple problems it can also be successfully applied to standard digital quantum machines. This work paves the way for porting quantum many-body methods based on imaginary-time propagation to near-term quantum devices, enabling the future quantum simulation of the ground states of a broad class of microscopic systems.",
+        "source": "OpenAlex"
+    },
+    {
+        "title": "Quantum Chip Cuts Unintended Signals",
+        "authors": [
+            "David Ehrenstein"
+        ],
+        "year": 2024,
+        "doi": "https://doi.org/10.1103/physics.17.s113",
+        "abstract": null,
+        "source": "OpenAlex"
+    },
+    {
+        "title": "Reducing the Number of Wires on a Quantum Chip",
+        "authors": [
+            "David Ehrenstein"
+        ],
+        "year": 2025,
+        "doi": "https://doi.org/10.1103/physics.18.s110",
+        "abstract": null,
+        "source": "OpenAlex"
+    },
+    {
+        "title": "Cqlib: A High-Performance Software Stack for Quantum Computing",
+        "authors": [
+            " Tianyan Quantum Group"
+        ],
+        "year": 2026,
+        "doi": null,
+        "abstract": "This paper presents Cqlib, a high-performance software stack for quantum computing built around a unified quantum circuit model. Its native Rust core provides efficient implementations of circuit processing, quantum-state and operator computation, compilation, and optimization, while Python and C interfaces support algorithm development and system integration. Cqlib covers quantum program construction, simulation, analysis, compilation, device adaptation, and result processing under consistent program semantics. Through OpenQASM and the Quantum Control Instruction Set (QCIS), Cqlib supports program representation and hardware-oriented execution. Cqlib further provides backend interfaces for device execution, with Cqlib-Tianyan serving as one implementation for QCIS-compatible quantum hardware. Evaluations using parameterized compilation tasks from Benchpress and related tests show that Cqlib achieves good functional coverage, compilation correctness, and execution efficiency within the evaluated task scope. We develop Cqlib-Algorithm as a modular library of reusable operators and composable components for widely used quantum algorithms, including quantum search, phase estimation, and variational algorithms, with additional support for error mitigation. To complement these building blocks with domain-specific workflows, we further develop Cqlib-VQE, Cqlib-QAOA, and Cqlib-QML for application-level studies in quantum chemistry, combinatorial optimization, and quantum machine learning, respectively. Cqlib also integrates source-grounded Skills and MCP-based tools to support agent-assisted program generation, backend execution, and result-guided workflow refinement. Overall, Cqlib provides a unified and extensible software foundation that connects quantum algorithm development, simulation, compilation, and execution on QCIS-compatible quantum hardware.",
+        "source": "arXiv"
+    },
+    {
+        "title": "Scalable Architecture for Quantum Information Processing with Atoms in Optical Micro-Structures",
+        "authors": [
+            "Malte Schlosser",
+            "Sascha Tichelmann",
+            "Jens Kruse",
+            "Gerhard Birkl"
+        ],
+        "year": 2011,
+        "doi": "10.1007/s11128-011-0297-z",
+        "abstract": "We review recent experimental progress towards quantum information processing and quantum simulation using neutral atoms in two-dimensional (2D) arrays of optical microtraps as 2D registers of qubits. We describe a scalable quantum information architecture based on micro-fabricated optical elements, simultaneously targeting the important issues of single-site addressability and scalability. This approach provides flexible and integrable configurations for quantum state storage, manipulation, and retrieval. We present recent experimental results on the initialization and coherent one-qubit rotation of up to 100 individually addressable qubits, the coherent transport of atomic quantum states in a scalable quantum shift register, and discuss the feasibility of two-qubit gates in 2D microtrap arrays.",
+        "source": "arXiv"
+    },
+    {
+        "title": "Sub-2-microseconds round trip between an FPGA and a decoding host for quantum error correction",
+        "authors": [
+            "Taiyi Quantum"
+        ],
+        "year": 2026,
+        "doi": null,
+        "abstract": "Real-time quantum error correction places a classical round trip inside the control loop: syndrome data leave the control electronics, a decoder responds, and the decision must return before the next dependent gate. NVIDIA's NVQLink demonstrated that a quantum controller could exchange a short message with a GPU over Ethernet in a few microseconds. Building on that work, we customize the controller datapath for short syndrome messages and measure how much time can be saved on a round trip. A control field-programmable gate array (FPGA) issues 64-byte CUDA-Q remote procedure calls to an NVIDIA DGX Spark by remote direct memory access (RDMA) over Converged Ethernet version 2 (RoCEv2), on a 100 Gb/s link. On the Spark side, a single polling thread calls the relay, invokes a CUDA-Q decoding session and replies with one RDMA SEND. Every round trip is timed in the FPGA. A fast path of custom transmit and receive logic on the clock of the 100 Gb/s Ethernet media access controller of the FPGA (CMAC) reduces the latency contribution of the FPGA logic from 238 ns to 12 ns. Through the decoding session, the median latencies of nine bursts of 200 calls on the fast path lie between 1.87 and 1.95 microseconds. In a like-for-like test, with the same RDMA operating as the HSB reference path, the fast path median latency of the round trip is reduced from 2.23 to 1.99 microseconds. Independent measurements attribute 285 ns of that latency to the CMAC and transceivers, and 1.44 microseconds to the port-to-port turnaround of the Spark itself, i.e., about 85% of the round trip is spent beyond the CMAC. The Spark, rather than the protocol logic of the FPGA or the host software, now limits the link.",
+        "source": "arXiv"
+    },
+    {
+        "title": "Tianyan: Cloud services with quantum advantage",
+        "authors": [
+            " Tianyan Quantum Group"
+        ],
+        "year": 2025,
+        "doi": null,
+        "abstract": "Tianyan Quantum Cloud Platform offers cloud services demonstrating quantum advantage capabilities with a Zuchongzhi 3.0-like superconducting quantum processor. This cloud-accessible superconducting quantum prototype, named Tianyan-287, features 105 qubits and achieves high operational fidelities, with single-qubit gates, two-qubit gates, and readout fidelity at 99.90%, 99.56%, 98.7%, respectively. For a specific benchmark task involving random circuit sampling on a 74-qubit system over 24 cycles, the platform completes one million samples in just 18.4 minutes. In contrast, state-of-the-art classical supercomputers would require approximately 16,000 years to complete the equivalent calculation. To facilitate this, the platform provides access via Cqlib, an open-source SDK designed for working with quantum systems at the level of extended quantum circuits, operators, and primitives. The cloud service aims to democratize access to high-performance quantum hardware, enabling the community to validate and explore practical quantum advantages.",
+        "source": "arXiv"
+    },
+    {
+        "title": "One-dimensional continuous-time quantum walks",
+        "authors": [
+            "D. ben-Avraham",
+            "E. Bollt",
+            "C. Tamon"
+        ],
+        "year": 2004,
+        "doi": null,
+        "abstract": "We survey the equations of continuous-time quantum walks on simple one-dimensional lattices, which include the finite and infinite lines and the finite cycle, and compare them with the classical continuous-time Markov chains. The focus of our expository article is on analyzing these processes using the Laplace transform on the stochastic recurrences. The resulting time evolution equations, classical versus quantum, are strikingly similar in form, although dissimilar in behavior. We also provide comparisons with analyses performed using spectral methods.",
+        "source": "arXiv"
+    },
+    {
+        "paper_id": "https://openalex.org/W3153990350",
+        "title": "Machine learning and deep learning",
+        "authors": [
+            "Christian Janiesch",
+            "Patrick Zschech",
+            "Kai Heinrich"
+        ],
+        "abstract": "Today, intelligent systems that offer artificial intelligence capabilities often rely on machine learning. Machine learning describes the capacity of systems to learn from problem-specific training data to automate the process of analytical model building and solve associated tasks. Deep learning is a machine learning concept based on artificial neural networks. For many applications, deep learning models outperform shallow machine learning models and traditional data analysis approaches. In this article, we summarize the fundamentals of machine learning and deep learning to generate a broader understanding of the methodical underpinning of current intelligent systems. In particular, we provide a conceptual distinction between relevant terms and concepts, explain the process of automated analytical model building through machine learning and deep learning, and discuss the challenges that arise when implementing such intelligent systems in the field of electronic markets and networked business. These naturally go beyond technological aspects and highlight issues in human-machine interaction and artificial intelligence servitization.",
+        "doi": "https://doi.org/10.1007/s12525-021-00475-2",
+        "arxiv_id": null,
+        "publication_date": "2021-04-08",
+        "year": 2021,
+        "journal_or_conference": "Electronic Markets",
+        "source": "OpenAlex",
+        "paper_url": "https://doi.org/10.1007/s12525-021-00475-2",
+        "pdf_url": "https://link.springer.com/content/pdf/10.1007/s12525-021-00475-2.pdf",
+        "keywords": [
+            "machine learning",
+            "deep learning",
+            "artificial neural networks",
+            "intelligent systems",
+            "networked business",
+            "human-machine interaction"
+        ],
+        "citation_count": 4469
+    },
+    {
+        "paper_id": "https://openalex.org/W4214495460",
+        "title": "Machine Learning",
+        "authors": [
+            "Πάνος Λουρίδας",
+            "Christof Ebert"
+        ],
+        "abstract": "In machine learning, a computer first learns to perform a task by studying a training set of examples. The computer then performs the same task with data it hasn't encountered before. This article presents a brief overview of machine-learning technologies, with a concrete case study from code analysis.",
+        "doi": "https://doi.org/10.1109/ms.2016.114",
+        "arxiv_id": null,
+        "publication_date": "2016-08-24",
+        "year": 2016,
+        "journal_or_conference": "IEEE Software",
+        "source": "OpenAlex",
+        "paper_url": "https://doi.org/10.1109/ms.2016.114",
+        "pdf_url": null,
+        "keywords": [
+            "machine learning",
+            "code analysis",
+            "training data",
+            "generalization to unseen data",
+            "software engineering applications"
+        ],
+        "citation_count": 331
+    },
+    {
+        "paper_id": "https://openalex.org/W2936610054",
+        "title": "Econometrics and Machine Learning",
+        "authors": [
+            "Arthur Charpentier",
+            "Emmanuel Flachaire",
+            "Antoine Ly"
+        ],
+        "abstract": "On the face of it, econometrics and machine learning share a common goal: to build a predictive model, for a variable of interest, using explanatory variables (or features). However, the two fields have developed in parallel, thus creating two different cultures. Econometrics set out to build probabilistic models designed to describe economic phenomena, while machine learning uses algorithms capable of learning from their mistakes, generally for classification purposes (sounds, images, etc.). Yet in recent years, learning models have been found to be more effective than traditional econometric methods (the price to pay being lower explanatory power) and are, above all, capable of handling much larger datasets. Given this, econometricians need to understand what the two cultures are, what differentiates them and, above all, what they have in common in order to draw on tools developed by the statistical learning community with a view to incorporating them into econometric models.",
+        "doi": "https://doi.org/10.24187/ecostat.2018.505d.1970",
+        "arxiv_id": null,
+        "publication_date": "2019-04-11",
+        "year": 2019,
+        "journal_or_conference": "Economie et Statistique / Economics and Statistics",
+        "source": "OpenAlex",
+        "paper_url": "https://doi.org/10.24187/ecostat.2018.505d.1970",
+        "pdf_url": null,
+        "keywords": [
+            "econometrics",
+            "machine learning",
+            "statistical learning",
+            "predictive modeling",
+            "classification",
+            "big data",
+            "econometric models",
+            "explanatory power"
+        ],
+        "citation_count": 1100
+    },
+    {
+        "paper_id": "https://openalex.org/W1563853840",
+        "title": "Machine Learning and Law",
+        "authors": [
+            "Harry Surden"
+        ],
+        "abstract": "This Article explores the application of machine learning techniques within the practice of law. Broadly speaking “machine learning” refers to computer algorithms that have the ability to “learn” or improve in performance over time on some task. In general, machine learning algorithms are designed to detect patterns in data and then apply these patterns going forward to new data in order to automate particular tasks. Outside of law, machine learning techniques have been successfully applied to automate tasks that were once thought to necessitate human intelligence — for example language translation, fraud-detection, driving automobiles, facial recognition, and data-mining. If performing well, machine learning algorithms can produce automated results that approximate those that would have been made by a similarly situated person. This Article begins by explaining some basic principles underlying machine learning methods, in a manner accessible to non-technical audiences. The second part explores a broader puzzle: legal practice is thought to require advanced cognitive abilities, but such higher-order cognition remains outside the capability of current machine-learning technology. This part identifies a core principle: how certain tasks that are normally thought to require human intelligence can sometimes be automated through the use of non-intelligent computational techniques that employ heuristics or proxies (e.g., statistical correlations) capable of producing useful, “intelligent” results. The third part applies this principle to the practice of law, discussing machine-learning automation in the context of certain legal tasks currently performed by attorneys: including predicting the outcomes of legal cases, finding hidden relationships in legal documents and data, electronic discovery, and the automated organization of documents.",
+        "doi": null,
+        "arxiv_id": null,
+        "publication_date": "2014-03-01",
+        "year": 2014,
+        "journal_or_conference": "Colorado Law Scholarly Commons (University of Colorado Colorado Springs)",
+        "source": "OpenAlex",
+        "paper_url": "https://scholar.law.colorado.edu/articles/81",
+        "pdf_url": null,
+        "keywords": [
+            "machine learning",
+            "legal practice",
+            "legal prediction",
+            "electronic discovery",
+            "document organization",
+            "legal text analysis",
+            "higher-order cognition",
+            "artificial intelligence in law"
+        ],
+        "citation_count": 446
+    },
+    {
+        "paper_id": "https://openalex.org/W2337082154",
+        "title": "Machine learning phases of matter",
+        "authors": [
+            "Juan Carrasquilla",
+            "Roger G. Melko"
+        ],
+        "abstract": null,
+        "doi": "https://doi.org/10.1038/nphys4035",
+        "arxiv_id": null,
+        "publication_date": "2017-02-13",
+        "year": 2017,
+        "journal_or_conference": "Nature Physics",
+        "source": "OpenAlex",
+        "paper_url": "https://doi.org/10.1038/nphys4035",
+        "pdf_url": null,
+        "keywords": [
+            "machine learning",
+            "states of matter",
+            "phase transitions",
+            "condensed matter",
+            "artificial neural networks",
+            "convolutional neural networks",
+            "order parameter",
+            "Hamiltonian",
+            "Monte Carlo sampling"
+        ],
+        "citation_count": 1837
+    },
+    {
+        "paper_id": "http://arxiv.org/abs/2511.22858v1",
+        "title": "RAG System for Supporting Japanese Litigation Procedures: Faithful Response Generation Complying with Legal Norms",
+        "authors": [
+            "Yuya Ishihara",
+            "Atsushi Keyaki",
+            "Hiroaki Yamada",
+            "Ryutaro Ohara",
+            "Mihoko Sumida"
+        ],
+        "abstract": "This study discusses the essential components that a Retrieval-Augmented Generation (RAG)-based LLM system should possess in order to support Japanese medical litigation procedures complying with legal norms. In litigation, expert commissioners, such as physicians, architects, accountants, and engineers, provide specialized knowledge to help judges clarify points of dispute. When considering the substitution of these expert roles with a RAG-based LLM system, the constraint of strict adherence to legal norms is imposed. Specifically, three requirements arise: (1) the retrieval module must retrieve appropriate external knowledge relevant to the disputed issues in accordance with the principle prohibiting the use of private knowledge, (2) the responses generated must originate from the context provided by the RAG and remain faithful to that context, and (3) the retrieval module must reference external knowledge with appropriate timestamps corresponding to the issues at hand. This paper discusses the design of a RAG-based LLM system that satisfies these requirements.",
+        "doi": null,
+        "arxiv_id": "2511.22858v1",
+        "publication_date": "2025-11-28",
+        "year": 2025,
+        "journal_or_conference": null,
+        "source": "arXiv",
+        "paper_url": "http://arxiv.org/abs/2511.22858v1",
+        "pdf_url": "https://arxiv.org/pdf/2511.22858v1",
+        "keywords": [],
+        "citation_count": null
+    },
+    {
+        "paper_id": "http://arxiv.org/abs/2401.15391v1",
+        "title": "MultiHop-RAG: Benchmarking Retrieval-Augmented Generation for Multi-Hop Queries",
+        "authors": [
+            "Yixuan Tang",
+            "Yi Yang"
+        ],
+        "abstract": "Retrieval-augmented generation (RAG) augments large language models (LLM) by retrieving relevant knowledge, showing promising potential in mitigating LLM hallucinations and enhancing response quality, thereby facilitating the great adoption of LLMs in practice. However, we find that existing RAG systems are inadequate in answering multi-hop queries, which require retrieving and reasoning over multiple pieces of supporting evidence. Furthermore, to our knowledge, no existing RAG benchmarking dataset focuses on multi-hop queries. In this paper, we develop a novel dataset, MultiHop-RAG, which consists of a knowledge base, a large collection of multi-hop queries, their ground-truth answers, and the associated supporting evidence. We detail the procedure of building the dataset, utilizing an English news article dataset as the underlying RAG knowledge base. We demonstrate the benchmarking utility of MultiHop-RAG in two experiments. The first experiment compares different embedding models for retrieving evidence for multi-hop queries. In the second experiment, we examine the capabilities of various state-of-the-art LLMs, including GPT-4, PaLM, and Llama2-70B, in reasoning and answering multi-hop queries given the evidence. Both experiments reveal that existing RAG methods perform unsatisfactorily in retrieving and answering multi-hop queries. We hope MultiHop-RAG will be a valuable resource for the community in developing effective RAG systems, thereby facilitating greater adoption of LLMs in practice. The MultiHop-RAG and implemented RAG system is publicly available at https://github.com/yixuantt/MultiHop-RAG/.",
+        "doi": null,
+        "arxiv_id": "2401.15391v1",
+        "publication_date": "2024-01-27",
+        "year": 2024,
+        "journal_or_conference": null,
+        "source": "arXiv",
+        "paper_url": "http://arxiv.org/abs/2401.15391v1",
+        "pdf_url": "https://arxiv.org/pdf/2401.15391v1",
+        "keywords": [],
+        "citation_count": null
+    },
+    {
+        "paper_id": "http://arxiv.org/abs/2412.12881v1",
+        "title": "RAG-Star: Enhancing Deliberative Reasoning with Retrieval Augmented Verification and Refinement",
+        "authors": [
+            "Jinhao Jiang",
+            "Jiayi Chen",
+            "Junyi Li",
+            "Ruiyang Ren",
+            "Shijie Wang",
+            "Wayne Xin Zhao",
+            "Yang Song",
+            "Tao Zhang"
+        ],
+        "abstract": "Existing large language models (LLMs) show exceptional problem-solving capabilities but might struggle with complex reasoning tasks. Despite the successes of chain-of-thought and tree-based search methods, they mainly depend on the internal knowledge of LLMs to search over intermediate reasoning steps, limited to dealing with simple tasks involving fewer reasoning steps. In this paper, we propose \\textbf{RAG-Star}, a novel RAG approach that integrates the retrieved information to guide the tree-based deliberative reasoning process that relies on the inherent knowledge of LLMs. By leveraging Monte Carlo Tree Search, RAG-Star iteratively plans intermediate sub-queries and answers for reasoning based on the LLM itself. To consolidate internal and external knowledge, we propose an retrieval-augmented verification that utilizes query- and answer-aware reward modeling to provide feedback for the inherent reasoning of LLMs. Our experiments involving Llama-3.1-8B-Instruct and GPT-4o demonstrate that RAG-Star significantly outperforms previous RAG and reasoning methods.",
+        "doi": null,
+        "arxiv_id": "2412.12881v1",
+        "publication_date": "2024-12-17",
+        "year": 2024,
+        "journal_or_conference": null,
+        "source": "arXiv",
+        "paper_url": "http://arxiv.org/abs/2412.12881v1",
+        "pdf_url": "https://arxiv.org/pdf/2412.12881v1",
+        "keywords": [],
+        "citation_count": null
+    },
+    {
+        "paper_id": "http://arxiv.org/abs/2402.07483v2",
+        "title": "T-RAG: Lessons from the LLM Trenches",
+        "authors": [
+            "Masoomali Fatehkia",
+            "Ji Kim Lucas",
+            "Sanjay Chawla"
+        ],
+        "abstract": "Large Language Models (LLM) have shown remarkable language capabilities fueling attempts to integrate them into applications across a wide range of domains. An important application area is question answering over private enterprise documents where the main considerations are data security, which necessitates applications that can be deployed on-prem, limited computational resources and the need for a robust application that correctly responds to queries. Retrieval-Augmented Generation (RAG) has emerged as the most prominent framework for building LLM-based applications. While building a RAG is relatively straightforward, making it robust and a reliable application requires extensive customization and relatively deep knowledge of the application domain. We share our experiences building and deploying an LLM application for question answering over private organizational documents. Our application combines the use of RAG with a finetuned open-source LLM. Additionally, our system, which we call Tree-RAG (T-RAG), uses a tree structure to represent entity hierarchies within the organization. This is used to generate a textual description to augment the context when responding to user queries pertaining to entities within the organization's hierarchy. Our evaluations, including a Needle in a Haystack test, show that this combination performs better than a simple RAG or finetuning implementation. Finally, we share some lessons learned based on our experiences building an LLM application for real-world use.",
+        "doi": null,
+        "arxiv_id": "2402.07483v2",
+        "publication_date": "2024-02-12",
+        "year": 2024,
+        "journal_or_conference": null,
+        "source": "arXiv",
+        "paper_url": "http://arxiv.org/abs/2402.07483v2",
+        "pdf_url": "https://arxiv.org/pdf/2402.07483v2",
+        "keywords": [],
+        "citation_count": null
+    },
+    {
+        "paper_id": "http://arxiv.org/abs/2504.01346v4",
+        "title": "RAG over Tables: Hierarchical Memory Index, Multi-Stage Retrieval, and Benchmarking",
+        "authors": [
+            "Jiaru Zou",
+            "Dongqi Fu",
+            "Sirui Chen",
+            "Xinrui He",
+            "Zihao Li",
+            "Yada Zhu",
+            "Jiawei Han",
+            "Jingrui He"
+        ],
+        "abstract": "Retrieval-Augmented Generation (RAG) enhances Large Language Models (LLMs) by integrating them with an external knowledge base to improve the answer relevance and accuracy. In real-world scenarios, beyond pure text, a substantial amount of knowledge is stored in tables, and user questions often require retrieving answers that are distributed across multiple tables. Retrieving knowledge from a table corpora (i.e., various individual tables) for a question remains nascent, at least, for (i) how to understand intra- and inter-table knowledge effectively, (ii) how to filter unnecessary tables and how to retrieve the most relevant tables efficiently, (iii) how to prompt LLMs to infer over the retrieval, (iv) how to evaluate the corresponding performance in a realistic setting. Facing the above challenges, in this paper, we first propose a table-corpora-aware RAG framework, named T-RAG, which consists of the hierarchical memory index, multi-stage retrieval, and graph-aware prompting for effective and efficient table knowledge retrieval and inference. Further, we first develop a multi-table question answering benchmark named MultiTableQA, which spans 3 different task types, 57,193 tables, and 23,758 questions in total, and the sources are all from real-world scenarios. Based on MultiTableQA, we did the holistic comparison over table retrieval methods, RAG methods, and table-to-graph representation learning methods, where T-RAG shows the leading accuracy, recall, and running time performance. Also, under T-RAG, we evaluate the inference ability upgrade of different LLMs. Code and Data are available at https://github.com/jiaruzouu/T-RAG",
+        "doi": null,
+        "arxiv_id": "2504.01346v4",
+        "publication_date": "2025-04-02",
+        "year": 2025,
+        "journal_or_conference": null,
+        "source": "arXiv",
+        "paper_url": "http://arxiv.org/abs/2504.01346v4",
+        "pdf_url": "https://arxiv.org/pdf/2504.01346v4",
+        "keywords": [],
+        "citation_count": null
+    }
+]

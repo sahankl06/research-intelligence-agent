@@ -1,0 +1,95 @@
+[
+    {
+        "paper": {
+            "paper_id": "https://openalex.org/W4403901154",
+            "title": "IOT-BASED SKIN HEALTH MONITORING SYSTEM",
+            "authors": [],
+            "abstract": "A significant rise in the numeral of skin disease patients, which is cause for concern and needs to be addressed.A doctor's observations and experiences always serve as the basis for the diagnosis process. Following a misdiagnosis, a delayed diagnosis, or no diagnosis at all, a person may experience a number of common symptoms, including side effects, allergies, and even an increased risk of skin cancer. In follow-up, the assessment of skin changes is essential to the accurate diagnosis. Skin conditions can be recognised and predicted, and diagnoses can be made outside of physical boundaries thanks to partnerships and technological advancements. An Internet of Things-based skin surveillance system that makes it easier to keep an eye on skin patients in faroff places was suggested in the article. This system aims to provide a comprehensive and personalized solution for skin health monitoring. It comprises of an IoT-enabled device and a mobile application that allows users to track and monitor their skin health. The device is equipped with advanced sensors and algorithms that enable it to measure skin moisture, temperature, and pH levels. Overall, we think this is an innovative and effective solution for skin health monitoring. It is a great way for people to keep track of their skin health and stay on top of any potential skin issues. It is also a great way for people to take proactive steps to improve their skin health.",
+            "doi": "https://doi.org/10.31032/ijbpas/2024/13.11.8488",
+            "arxiv_id": null,
+            "publication_date": "2024-11-01",
+            "year": 2024,
+            "journal_or_conference": "International Journal of Biology Pharmacy and Allied Sciences",
+            "source": "OpenAlex",
+            "paper_url": "https://doi.org/10.31032/ijbpas/2024/13.11.8488",
+            "pdf_url": "https://doi.org/10.31032/ijbpas/2024/13.11.8488",
+            "keywords": [
+                "Internet of Things",
+                "remote patient monitoring",
+                "skin moisture measurement",
+                "skin temperature",
+                "skin pH",
+                "wearable sensors",
+                "mobile application",
+                "dermatological diagnosis",
+                "skin cancer risk"
+            ],
+            "citation_count": 30
+        },
+        "errors": [
+            "Missing authors"
+        ]
+    },
+    {
+        "paper": {
+            "paper_id": "https://openalex.org/W7163128544",
+            "title": "Health monitoring vehicle system",
+            "authors": [],
+            "abstract": "This project presents an IoT-based Health Monitoring Vehicle designed for hospitals to monitor patient health parameters. The system uses ESP8266 NodeMCU, MAX30100 sensor, and LM35 temperature sensor to measure heart rate, oxygen level (SpO₂), and body temperature. The mini robotic vehicle can be controlled through a webpage interface and can move to different patients to collect health data. The measured data is transmitted via WiFi and displayed on a webpage for real-time monitoring. This system helps doctors and nurses easily monitor multiple patients and improves healthcare efficiency.",
+            "doi": "https://doi.org/10.56726/irjmets99475",
+            "arxiv_id": null,
+            "publication_date": "2026-06-02",
+            "year": 2026,
+            "journal_or_conference": "International Research Journal of Modernization in Engineering Technology and Science",
+            "source": "OpenAlex",
+            "paper_url": "https://doi.org/10.56726/irjmets99475",
+            "pdf_url": "https://doi.org/10.56726/irjmets99475",
+            "keywords": [
+                "Internet of Things",
+                "patient health monitoring",
+                "NodeMCU ESP8266",
+                "MAX30100 sensor",
+                "LM35 temperature sensor",
+                "heart rate measurement",
+                "oxygen saturation",
+                "body temperature",
+                "robotic vehicle",
+                "real-time monitoring",
+                "hospital patient monitoring"
+            ],
+            "citation_count": 0
+        },
+        "errors": [
+            "Missing authors"
+        ]
+    },
+    {
+        "paper": {
+            "paper_id": "https://openalex.org/W7125396385",
+            "title": "Livestock Health Monitoring for Cattle",
+            "authors": [],
+            "abstract": "Cattle health monitoring is a critical part of modern livestock management, yet most farmers still rely on manual observation to detect diseases or abnormal behavior. This often leads to delayed treatment, reduced productivity, and increased economic loss. With growing concerns about animal welfare and farm efficiency, there is a need for an automated and reliable system that can continuously track cattle health. To address this, we developed an intelligent livestock health monitoring system that uses IoT sensors and Machine Learning (ML) to detect abnormal temperature, movement patterns, and distress sounds in cattle. The system integrates the ESP32 microcontroller, DS18B20 temperature sensor, MPU6050 motion sensor, and INMP441 microphone for real-time data collection.A CNN-based audio classifier detects abnormal vocalization patterns, while an MLP-based sensor classifier analyzes temperature and motion anomalies.A hybrid decision fusion model combines both predictions to determine the cow's final health status with high reliability. All processed data and predictions are stored in Firebase, and the farmer is notified instantly through a dedicated mobile/web dashboard. This approach provides farmers with accurate insights, early disease detection, continuous monitoring, and easy access to health reports in a simple and user-friendly platform.",
+            "doi": "https://doi.org/10.56726/irjmets85467",
+            "arxiv_id": null,
+            "publication_date": "2026-01-22",
+            "year": 2026,
+            "journal_or_conference": "International Research Journal of Modernization in Engineering Technology and Science",
+            "source": "OpenAlex",
+            "paper_url": "https://doi.org/10.56726/irjmets85467",
+            "pdf_url": "https://doi.org/10.56726/irjmets85467",
+            "keywords": [
+                "cattle health monitoring",
+                "livestock disease detection",
+                "IoT sensors",
+                "audio classification",
+                "body temperature monitoring",
+                "motion pattern analysis",
+                "ESP32 microcontroller"
+            ],
+            "citation_count": 0
+        },
+        "errors": [
+            "Missing authors"
+        ]
+    }
+]

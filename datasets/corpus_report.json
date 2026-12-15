@@ -1,0 +1,74 @@
+{
+    "total_unique_papers": 691,
+    "invalid_records": 0,
+    "source_distribution": {
+        "OpenAlex": 321,
+        "arXiv": 370
+    },
+    "year_distribution": {
+        "1987": 2,
+        "1994": 1,
+        "1995": 1,
+        "1996": 2,
+        "1997": 3,
+        "1998": 5,
+        "1999": 3,
+        "2000": 6,
+        "2001": 2,
+        "2002": 6,
+        "2003": 4,
+        "2004": 8,
+        "2005": 11,
+        "2006": 6,
+        "2007": 7,
+        "2008": 10,
+        "2009": 5,
+        "2010": 3,
+        "2011": 10,
+        "2012": 3,
+        "2013": 8,
+        "2014": 7,
+        "2015": 6,
+        "2016": 7,
+        "2017": 11,
+        "2018": 21,
+        "2019": 33,
+        "2020": 56,
+        "2021": 64,
+        "2022": 60,
+        "2023": 69,
+        "2024": 81,
+        "2025": 94,
+        "2026": 75
+    },
+    "metadata_coverage": {
+        "abstract": {
+            "count": 644,
+            "percentage": 93.2
+        },
+        "doi": {
+            "count": 448,
+            "percentage": 64.83
+        },
+        "pdf_url": {
+            "count": 516,
+            "percentage": 74.67
+        },
+        "authors": {
+            "count": 691,
+            "percentage": 100.0
+        }
+    },
+    "top_keywords": {
+        "quantum computing": 99,
+        "artificial intelligence": 88,
+        "quantum programming languages": 44,
+        "quantum algorithms": 33,
+        "quantum programming": 32,
+        "quantum programs": 18,
+        "qubits": 17,
+        "quantum simulation": 17,
+        "quantum computing hardware": 16,
+        "Grover's algorithm": 15
+    }
+}
